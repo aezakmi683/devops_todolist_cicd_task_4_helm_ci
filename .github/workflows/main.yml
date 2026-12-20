@@ -54,7 +54,7 @@ jobs:
           path: .
 
   docker-ci:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     if: ${{ github.ref_name == 'main' }}
     needs: python-ci
     steps:
